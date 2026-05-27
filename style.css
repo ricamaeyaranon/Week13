@@ -1,0 +1,43 @@
+:root {
+  --bs-primary: #6200EA;        
+  --bs-primary-hover: #4a00b8;  
+}
+
+.btn-primary {
+  background-color: var(--bs-primary);
+  border-color: var(--bs-primary);
+}
+
+.btn-primary:hover, .btn-primary:focus {
+  background-color: var(--bs-primary-hover);
+  border-color: var(--bs-primary-hover);
+}
+
+.card {
+  border-radius: 12px;
+  border: none;
+}
+
+.modal-content {
+  border-radius: 16px;
+}
+
+.home {
+    height: auto;
+    object-fit: cover;
+    max-height: 250px; 
+}
+
+@media (min-width: 768px) {
+    .home{
+        max-height: 450px; 
+  }
+}
+footer {
+    background-color: #212529; 
+    color: #ffffff;            
+    padding: 20px 0;          
+    margin-top: 50px;          
+    font-size: 14px;           
+    width: 100%;
+}
